@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "The Sharp Fundamental Gap for the One-Dimensional Neumann p-Laplacian with Convex Potentials"
+type: article
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: Independent researcher
+date-released: 2026-12-30
+version: "1.0"
+repository-code: "https://github.com/mik-tf/neumann-plaplacian-fundamental-gap-convex"
+license: CC-BY-4.0
+keywords:
+  - p-Laplacian
+  - Neumann eigenvalues
+  - fundamental gap
+  - convex potential
+  - generalized Prufer transformation
+  - Lean 4

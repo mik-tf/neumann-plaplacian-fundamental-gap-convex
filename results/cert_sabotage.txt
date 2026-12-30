@@ -1,0 +1,8 @@
+=== Sabotage Control & Mutant Rejection Suite ===
+CONTROL=PASS (unsabotaged baseline verified)
+SAB1 (b>1)=REJECTED [PASS]
+SAB2 (L1<R1)=REJECTED [PASS]
+SAB3 (X_L>X_R)=REJECTED [PASS]
+SAB4 (Fp>0)=REJECTED [PASS]
+SAB5 (G0=5.0)=REJECTED [PASS]
+ALL 5/5 SABOTAGE TARGETS CLEANLY REJECTED [PASS]

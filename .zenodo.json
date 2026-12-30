@@ -1,0 +1,31 @@
+{
+  "title": "The Sharp Fundamental Gap for the One-Dimensional Neumann p-Laplacian with Convex Potentials",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/neumann-plaplacian-fundamental-gap-convex",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>For every exponent p in (1, infinity), every bounded interval I in R of length D > 0, and every continuous convex potential V in C(bar(I)), we prove the sharp fundamental gap lower bound lambda_{2,p}^N(V) - lambda_{1,p}^N(V) >= (p - 1)(pi_p / D)^p for the one-dimensional Neumann p-Laplacian -(|u'|^(p-2) u')' + V |u|^(p-2) u = lambda |u|^(p-2) u with u'(partial I) = 0, where pi_p = 2 pi / (p sin(pi/p)), with equality if and only if V is constant on I. Combining convex-to-affine reduction and half-line rescaling coercivity with a nonlinear energy trace identity that forces lambda_{2,p}^N(ax) > a at any stationary tilt (eliminating the generalized Prufer turning point), we prove reflected inverse-phase ordering X(s) + X(pi_p - s) < 0 and paired-integral positivity I > 0. The ordered-field algebraic core is formalized without sorry in standalone Lean 4.36.0, supplemented by a zero-libm directed-rounding C99 interval certifier and independent high-precision numerical cross-checks.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "https://orcid.org/0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "p-Laplacian",
+    "Neumann eigenvalues",
+    "fundamental gap",
+    "convex potential",
+    "generalized Prufer transformation",
+    "Lean 4"
+  ],
+  "language": "eng"
+}

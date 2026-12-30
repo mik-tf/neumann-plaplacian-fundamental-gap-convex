@@ -1,0 +1,8 @@
+ 04:24:56 up 18 days,  3:24, 14 users,  load average: 1.29, 4.14, 4.13
+=== Compiler Info ===
+gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+cert_O0: insns=7037 FMA=0 hwsqrt=0 x87=0 libm=0 bad_math_sym=0
+cert_O2: insns=4508 FMA=0 hwsqrt=0 x87=0 libm=0 bad_math_sym=0
+-O0 == -O2 == ASan+UBSan SHA256: 139f1c3afcae5a495e3702c1528cf3daec03e82d57f56f8e03243cb901a33f5f == 139f1c3afcae5a495e3702c1528cf3daec03e82d57f56f8e03243cb901a33f5f == 139f1c3afcae5a495e3702c1528cf3daec03e82d57f56f8e03243cb901a33f5f
+Sabotage: ALL 5/5 PASS
+REPLAY OK

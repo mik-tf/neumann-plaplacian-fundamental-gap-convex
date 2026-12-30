@@ -1,0 +1,5 @@
+name = "NeumannPLapGap"
+defaultTargets = ["NeumannPLapGap"]
+
+[[lean_lib]]
+name = "NeumannPLapGap"

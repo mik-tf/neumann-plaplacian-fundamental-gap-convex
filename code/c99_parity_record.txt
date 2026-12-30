@@ -1,0 +1,19 @@
+Dual-compiler C99 parity record for code/cert_neumann_plap_gap.c
+Source SHA256: verified via code/replay.sh and results/SHA256SUMS
+Stdout SHA256 across all binaries and compilers: 139f1c3afcae5a495e3702c1528cf3daec03e82d57f56f8e03243cb901a33f5f
+
+Compiler 1: gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0 (see results/cert_gcc13.txt)
+- cert_O0: insns=7738 FMA=0 hwsqrt=0 x87=0 libm=0 bad_math_sym=0
+- cert_O2: insns=4379 FMA=0 hwsqrt=0 x87=0 libm=0 bad_math_sym=0
+- 3-way parity (-O0 == -O2 == ASan+UBSan): PASS
+- Sabotage suite: ALL 5/5 PASS
+- Replay verdict: REPLAY OK
+
+Compiler 2: gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0 (see results/cert_gcc15.txt)
+- cert_O0: insns=7037 FMA=0 hwsqrt=0 x87=0 libm=0 bad_math_sym=0
+- cert_O2: insns=4508 FMA=0 hwsqrt=0 x87=0 libm=0 bad_math_sym=0
+- 3-way parity (-O0 == -O2 == ASan+UBSan): PASS
+- Sabotage suite: ALL 5/5 PASS
+- Replay verdict: REPLAY OK
+
+Cross-compiler SHA256 parity (GCC 13.3.0 == GCC 15.2.0): PASS

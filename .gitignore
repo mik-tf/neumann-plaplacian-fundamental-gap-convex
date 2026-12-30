@@ -1,0 +1,9 @@
+*.pdf
+!figures/*.pdf
+!intro/figures/*.pdf
+!neumann-plaplacian-fundamental-gap-convex.pdf
+!intro/intro.pdf
+__pycache__/
+*.pyc
+lean/.lake/
+code/build_replay/

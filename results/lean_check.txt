@@ -1,0 +1,16 @@
+Build completed successfully (16 jobs).
+'NeumannPLapGap.endpoint_trace_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeumannPLapGap.stationary_lambda2_gt_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeumannPLapGap.stationary_b_in_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeumannPLapGap.prufer_denom_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeumannPLapGap.inverse_prufer_deriv_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeumannPLapGap.reflected_sum_neg_of_mean_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeumannPLapGap.reflected_sum_neg_discrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeumannPLapGap.reflected_square_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeumannPLapGap.paired_integrand_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeumannPLapGap.paired_riemann_sum_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeumannPLapGap.paired_integral_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeumannPLapGap.prufer_period_lt_two_k' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeumannPLapGap.neumann_plap_affine_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeumannPLapGap.neumann_plap_convex_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker_exit=0

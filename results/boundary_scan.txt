@@ -1,0 +1,23 @@
+Adversarial Boundary-Hypothesis Scan (MT-425)
+Paper: The Sharp Fundamental Gap for the One-Dimensional Neumann p-Laplacian with Convex Potentials (1 < p < infinity)
+Date: 2026-12-30
+Status: PASS
+
+1. Hypotheses on Interval Length D, Exponent p, and Convex Potentials V (Theorem 1):
+   - Exponent range p in (1, inf) and interval length D > 0: affine normalization x -> c + (D/2)y maps any bounded interval I of length D > 0 onto [-1, 1] and scales the free Neumann gap G_0 = (p-1)(pi_p/D)^p to (p-1)(pi_p/2)^p while preserving continuity and convexity of V. Both limit endpoints p -> 1+ and p -> inf are excluded from uniformity claims; every fixed p in (1, inf) is proved unconditionally.
+   - Continuity and convexity V in C(bar{I}): finiteness and convexity on [-1, 1] imply V is absolutely continuous (W^{1,1}(-1, 1)) with nondecreasing right derivative V'_+ in L^1(-1, 1) and uniform boundary control |(y+1)V'_+(y)| <= C on [-1, z_0 + delta], covering nonsmooth corners such as V(x) = 10|x| and flat-zero ramps such as V(x) = 20(x + 0.3)_+ as well as curved boundary slopes.
+   - Neumann boundary conditions u'(partial I) = 0 vs Dirichlet (Chen-Hauer arXiv:2608.13443): the Dirichlet p-Laplacian gap has lower bound (p-1)(2^p - 1)(pi_p/D)^p, whereas the Neumann p-Laplacian gap is strictly smaller by the factor (2^p - 1) and requires completely distinct turning-point elimination because lambda_{1,p}^N(ax) < 0 while lambda_{2,p}^N(ax) can a priori dip below a at arbitrary tilts.
+
+2. Affine Reduction, Nodal-Rescaling Differentiability, and Half-Line Coercivity Boundaries:
+   - Nonlinear quotient monotonicity: logarithmic flux w_i = |u_i'|^{p-2} u_i' / (|u_i|^{p-2} u_i) satisfies w_i' = V - lambda_i - (p-1)|w_i|^{p'} with w_i(+-1) = 0; scalar comparison forces (u_2/u_1)' > 0 across (-1, 1) (with (u_2/u_1)'(+-1) = 0 by Neumann boundary conditions) for all p in (1, inf), giving the exact (+, -, +) sign pattern of D = |u_2|^p - |u_1|^p at any stationary tilt without p = 2 Wronskians.
+   - Differentiability of lambda_2(tV + ax) for general continuous convex V: proved without p >= 2 smoothness by matching nodal-domain rescalings on (-1, z_0) and (z_0, 1) with p-Pohozaev weights theta_- and theta_+ so (z_tilde_0 - z_0) cancels identically.
+   - Half-line coercivity as |a| -> inf: rescaling y = a^(1/(p+1))(x + 1) yields lambda_j(a) = -a + a^(p/(p+1)) mu_j; uniform tail bounds int_R^{L} |w|^p dy <= M_0/R on [0, R] (for L > R) eliminate boundary extension jumps at y = L and force g(a) -> +inf.
+
+3. Nonlinear Energy Trace Identity and Generalized Prufer Reflection Boundaries:
+   - Regularity of |u_i'|^p = |w_i|^{p'}: since p' = p/(p-1) > 1 and w_i in C^1([-1, 1]), |w_i|^{p'} is C^1 everywhere on [-1, 1] (including at u_i' = w_i = 0), making E_i' = -a |u_i|^p valid for all 1 < p < inf without C^2 regularity of u_i.
+   - Turning-point elimination at stationary a > 0: the subtracted trace identity (lambda_2 - a)(R_2 - R_1) = (lambda_2 + a)(L_2 - L_1) + g(a)(L_1 - R_1) uses R_2 > R_1, L_2 > L_1, L_1 > R_1, lambda_2 + a > 0, and g(a) > 0 to force lambda_2(a) > a, so b = a/lambda_2 in (0, 1) and 1 - b X F >= 1 - b > 0 everywhere on [-1, 1].
+   - Rigorous equality rigidity (V constant iff gap == G_0): proved via the envelope monotonicity h(t) = min_a gap(tV + ax) on [0, 1] combined with strict positivity of int_{-1}^1 (V - l) D_V > 0 whenever V is non-affine convex and a = 0 minimizes gap(V + ax).
+
+4. Lean 4, C99, and Python Verification Boundaries:
+   - Lean 4.36.0 (`NeumannPLapGap`, 14 declarations in `AxiomsCheck.lean`, 13 audited in `Challenge.lean`, 0 sorry, standard axioms only, `leanchecker` exit 0) certifies the ordered-field algebraic chain (`Endpoint`, `Reflection`, `Squares`, `Integral`, `Gap`); analytic PDE/ODE existence and variational limits are proved in prose in Sections 2-3.
+   - Zero-libm C99 interval solver (`cert_neumann_plap_gap.c`, 6-way byte-identical `-O0 == -O2 == ASan+UBSan` across GCC 13.3.0 & 15.2.0, 5/5 sabotage rejections) certifies pi_p, G_0(p) for p in {3/2, 2, 3, 4}, p = 2 ODE shooting and inverse Prufer reflection, and algebraic kernel bounds; independent `mpmath`/`DOP853` checks confirm all 25 affine runs (residual <= 4.19e-7), 4 generalized Prufer runs, 16 non-affine convex potentials, and 9 coercivity scalings.
