@@ -34,7 +34,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 35P30 (primary); 35J92, 34L15, 35P15 (secondary).
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-30. DOI: [10.5281/zenodo.25798708](https://doi.org/10.5281/zenodo.25798708). Preprint. CC BY 4.0.*
 
 # Introduction {#sec.intro}
 
@@ -419,7 +419,7 @@ All verification sources, receipts, Lean 4 formalizations, and figure scripts ar
 - Independent `mpmath`/`DOP853` cross-check and figure generator: `code/mpmath_crosscheck.py`, `results/mpmath_crosscheck.txt`, and `figures/make_figures.py`.
 - Integrity manifest: `results/SHA256SUMS` (verified via `make verify-sums`).
 
-The code and data are archived at https://github.com/mik-tf/neumann-plaplacian-fundamental-gap-convex; the archived DOI is added in version 1.0.1.
+The code and data are archived at https://github.com/mik-tf/neumann-plaplacian-fundamental-gap-convex (DOI: 10.5281/zenodo.25798708).
 
 # Acknowledgements {#sec.ack .unnumbered}
 

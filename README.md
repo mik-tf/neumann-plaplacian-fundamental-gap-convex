@@ -2,7 +2,11 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30.
+Version 1.0.1, 2026-12-30.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25798708.svg)](https://doi.org/10.5281/zenodo.25798708)
+
+Archived at [doi:10.5281/zenodo.25798708](https://doi.org/10.5281/zenodo.25798708).
 
 For every exponent $1 < p < \infty$, every bounded open interval $I \subset \mathbb{R}$ of length $D > 0$, and every continuous convex potential $V \in C(\overline{I})$, the first two Neumann eigenvalues of $-(|u'|^{p-2}u')' + V(x)|u|^{p-2}u = \lambda|u|^{p-2}u$ with $u'(\partial I) = 0$ satisfy
 $$\lambda_{2,p}^N(V) - \lambda_{1,p}^N(V) \ge (p - 1)\left(\frac{\pi_p}{D}\right)^p, \qquad \pi_p := \frac{2\pi}{p \sin(\pi/p)},$$
@@ -29,7 +33,7 @@ with equality if and only if $V$ is constant on $I$.
 
 ## Cite as
 
-Michaël Perreault, *The Sharp Fundamental Gap for the One-Dimensional Neumann p-Laplacian with Convex Potentials*, preprint, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *The Sharp Fundamental Gap for the One-Dimensional Neumann p-Laplacian with Convex Potentials*, preprint, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 
